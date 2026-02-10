@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>welcome project</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+
+  <!-- Navbar -->
+  <nav id="navbar">
+    <h2 class="logo">Skills</h2>
+    <ul class="nav-links">
+      <li><a href="#home" class="nav-item active">Home</a></li>
+      <li><a href="#about" class="nav-item">About</a></li>
+      <li><a href="#projects" class="nav-item">Projects</a></li>
+      <li><a href="#contact" class="nav-item">Contact</a></li>
+    </ul>
+    <button id="darkModeToggle">🌙</button>
+  </nav>
+
+
+
+
+  <!-- Sections -->
+  <section id="home" class="section">Home Section
+    
+  </section>
+  <section id="about" class="section">About Section</section>
+  <section id="projects" class="section">Projects Section</section>
+
+  <!-- Contact Form -->
+  <section id="contact" class="section">
+    <h2>Contact Me</h2>
+    <form id="contactForm">
+      <input type="text" id="name" placeholder="Your Name" />
+      <small class="error" id="nameError"></small>
+
+      <input type="email" id="email" placeholder="Your Email" />
+      <small class="error" id="emailError"></small>
+
+      <textarea id="message" placeholder="Your Message"></textarea>
+      <small class="error" id="messageError"></small>
+
+      <button type="submit">Send Message</button>
+    </form>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
